@@ -1,0 +1,20 @@
+# Phase 1 dependencies (Steps 4–6). Later-phase packages are added when needed.
+# Versions pinned to what was installed and import-verified on Python 3.12.10.
+
+# PDF processing
+pymupdf==2.2
+pdfplumber==0.11.11
+
+# Data & machine learning
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.9.1
+joblib==1.6.0
+
+# API & configuration
+fastapi==0.166.0
+uvicorn==0.56.0
+pydantic-settings==2.16.4
+
+# Testing
+pytest==9.2.0
